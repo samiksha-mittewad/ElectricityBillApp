@@ -1,0 +1,24 @@
+# Java compiled files
+*.class
+
+# Java build directories
+target/
+build/
+out/
+
+# Tomcat generated files
+webapp/WEB-INF/classes/
+logs/
+temp/
+work/
+
+# IDE files
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code local files
+.vscode/
